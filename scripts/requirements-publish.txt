@@ -1,6 +1,6 @@
 # Resolved wheels for the Python 3.13 release workflow; regenerate with pip download.
 boto3==1.43.124 --hash=sha256:62edd40fdeef6523ee2f73f4ccbe754fde79200ad0763bd86f4422e8125b2735
-botocore==1.43.124 --hash=sha256:4651bac68d1aef78d42c8aefb514a6cd86fda07971b8348652a9d24f21b07965
+botocore==1.45.6 --hash=sha256:60cb9947081ac55aff1c9a8de6adfb5e54a3684d927719c76ced6a3112d9c846 --hash=sha256:9f5d6e7e005b4823eecaf7473332bcf6807c7894f76a69d5c022719c21d7718d
 jmespath==1.1.0 --hash=sha256:a5663118de4908c91729bea0acadca56526eb2698e83de10cd116ae0f4e97c64
 python-dateutil==2.9.0.post0 --hash=sha256:a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427
 s3transfer==0.19.3 --hash=sha256:24eb7535804306355e31c952a90022bf5b2f9d760f9a11062c7493a217c08553
